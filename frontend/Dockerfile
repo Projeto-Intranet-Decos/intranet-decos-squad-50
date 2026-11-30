@@ -9,7 +9,7 @@ COPY . .
 RUN npm run build
 
 
-FROM nginx:1.29-alpine@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de
+FROM nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 
 # A imagem gera o conf.d/default.conf a partir do template ao subir. O filtro limita a troca a
 # estas variáveis, para o envsubst não tocar nas do nginx ($host, $uri...).
