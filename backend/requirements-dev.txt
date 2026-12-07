@@ -1,4 +1,4 @@
 # Dependências só de desenvolvimento/teste. A imagem Docker instala apenas requirements.txt.
 -r requirements.txt
-httpx2==2.16.2
+httpx2==2.18.0
 pytest==9.2.0
